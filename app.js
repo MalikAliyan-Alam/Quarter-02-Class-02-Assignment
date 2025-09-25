@@ -87,5 +87,37 @@ console.log("Javascript Connected!");
 
 // Question 08
 
+// var A = [24, 53, 78, 91, 12];
 
+// var values = A[0];
 
+// for(var i = 0; i <= A.length ; i++){
+//     if(A[i] > values){
+//         values = A[i];
+//     }
+// }
+
+// console.log(values);
+
+// Question 09
+
+// var A = [24, 53, 78, 91, 12];
+
+// var values = A[0];
+
+// for(var i = 0; i <= A.length ; i++){
+//     if(A[i] < values){
+//         values = A[i];
+//     }
+// }
+
+// console.log(values);
+
+// Question 10
+
+// for(var i = 5; i <= 100; i){
+//     console.log(i + ", ");
+//     i += 5;
+// }
+
+// Assignment 17 to 20 Completed

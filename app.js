@@ -1,3 +1,5 @@
+
+
 console.log("Javascript Connected!");
 
 //  Question 01
@@ -44,6 +46,46 @@ console.log("Javascript Connected!");
 
 // part (A)
 
-for(var i = 0; i <= 10;i++){
-    console.log(i);
-}
+// for(var i = 1; i <= 10;i++){
+//     console.log(i);
+// }
+
+// part (B)
+
+// for(var i = 10; i >= 1;i--){
+//      console.log(i);
+//  }
+
+// part (C) and (D)
+
+// for(var i = 0; i <= 20; i++){
+//     if(i % 2 === 0){
+//         console.log("THis is a Even Numeber : " + i);        
+//     }else{
+//         console.log("This is an Odd Number : " + i);
+//     }
+// }
+
+// Question 07
+
+// var items = ["cake" , "applepie", "cookie", "chips", "patties"];
+
+// var userInput = prompt("Write Any Bakery Item You Want!", "cake");
+// var isFound = false;
+
+// for(var i = 0; i < userInput.length; i++){
+//     if(userInput === items[i]){
+//         alert("The Item " + userInput + " is available in OurBakery at Index " + i);
+//         isFound = true;
+//         break
+//     }
+// }
+
+// if(!isFound){
+//     alert("Sorry! This item is not Available!");
+// }
+
+// Question 08
+
+
+
